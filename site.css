@@ -92,3 +92,5 @@ a.item:hover h3{text-decoration:underline}
 .foot .col{display:flex;flex-direction:column;gap:4px;max-width:300px}
 .foot .en{flex-basis:100%;border-top:1px solid #3a3c42;padding-top:20px;font-size:14px;color:#a9a59b}
 @media (max-width:720px){.top nav{order:3;flex:1 1 100%;justify-content:flex-start;flex-wrap:nowrap;overflow-x:auto;gap:22px;padding-bottom:2px}.top .btn.s{margin-left:auto}.top nav a{white-space:nowrap}}
+.me{flex:0 1 300px;border-radius:16px;overflow:hidden;background:#1a1c20}
+.me img{width:100%;aspect-ratio:4/5;object-fit:cover}
