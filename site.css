@@ -1,0 +1,94 @@
+/* Musicalise – startpagina (6-12-2026). Eigen lettertypen, geen bronnen van buiten. */
+@font-face{font-family:Inter;font-weight:400;font-style:normal;font-display:swap;src:url(/fonts/inter-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:Inter;font-weight:500;font-style:normal;font-display:swap;src:url(/fonts/inter-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:Inter;font-weight:600;font-style:normal;font-display:swap;src:url(/fonts/inter-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:'Inter Tight';font-weight:600;font-style:normal;font-display:swap;src:url(/fonts/inter-tight-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:'Inter Tight';font-weight:700;font-style:normal;font-display:swap;src:url(/fonts/inter-tight-latin-700-normal.woff2) format('woff2')}
+
+:root{--paper:#f7f5f0;--white:#fff;--ink:#1a1c20;--text:#3d4048;--muted:#5a5d66;--line:#e3dfd6;--line2:#d9d4c8;--green:#1d5c4b;--green-d:#123d32;--green-l:#e4ede8;--red-l:#f6e6e2;--red:#7a2a1b;color-scheme:light}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:'Inter Tight',Inter,system-ui,sans-serif;font-weight:600;letter-spacing:-.02em;margin:0;line-height:1.15}
+p{margin:0}
+a{color:var(--green)}a:hover{color:var(--green-d)}
+img{max-width:100%;height:auto;display:block}
+.skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:#fff;padding:10px 14px;border-radius:8px;z-index:10}.skip:focus{left:8px}
+:focus-visible{outline:3px solid var(--green);outline-offset:3px;border-radius:6px}
+
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+.band{background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.dark{background:var(--ink);color:#f2efe8}
+.sec{padding:96px 0}
+.sec-s{padding:56px 0}
+.h2{font-size:clamp(28px,3.4vw,38px)}
+.txt{color:var(--text)}
+.stack{display:flex;flex-direction:column;gap:18px}
+.row{display:flex;flex-wrap:wrap;gap:56px;align-items:center}
+.row>*{min-width:0}
+
+/* kop */
+.top{border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:16px 26px;padding-top:20px;padding-bottom:20px}
+.wm{font-family:'Inter Tight',sans-serif;font-weight:700;font-size:24px;letter-spacing:-.02em;text-decoration:none;color:var(--ink)}
+.wm i{font-style:normal;color:var(--green)}
+.top nav{display:flex;flex-wrap:wrap;gap:8px 26px;flex:1;justify-content:flex-end;font-size:15px;font-weight:500}
+.top nav a{color:var(--ink);text-decoration:none}.top nav a:hover{text-decoration:underline}
+.btn{display:inline-block;text-decoration:none;font-weight:600;border-radius:10px;padding:13px 20px;border:2px solid var(--ink);background:var(--ink);color:#fff;font-size:16px;line-height:1.2}
+.btn:hover{color:#fff;background:#000}
+.btn.o{background:transparent;color:var(--ink)}.btn.o:hover{background:var(--ink);color:#fff}
+.btn.s{padding:9px 16px;font-size:15px}
+
+/* pitch */
+.hero{padding:72px 0 64px}
+.hero h1{font-size:clamp(30px,4.4vw,50px);line-height:1.12}
+.hero .meta{font-size:16px;color:var(--muted)}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.hero-l{flex:1 1 540px}
+.hero-r{flex:0 1 400px;display:flex;justify-content:center;gap:18px;align-items:flex-start}
+.photo{width:180px;height:390px;border-radius:24px;overflow:hidden;margin-top:56px;flex:none}
+.photo img{width:100%;height:100%;object-fit:cover}
+.phone{border-radius:34px;border:7px solid var(--ink);overflow:hidden;background:#fff;flex:none}
+@media (max-width:560px){.photo{display:none}.hero{padding-top:40px}}
+
+/* drie kolommen en lijsten */
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:40px}
+.cols h2{font-size:22px;margin-bottom:10px}
+.list{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));column-gap:56px}
+.list>*{border-top:1px solid var(--line2);padding:20px 0;display:flex;flex-direction:column;gap:4px;color:inherit;text-decoration:none}
+.list h3{font-size:20px}
+a.item:hover h3{text-decoration:underline}
+
+/* leerlijn */
+.dark .lead2{color:#c8c4ba}
+.tbl{overflow-x:auto;border-top:1px solid #3a3c42}
+.tbl table{border-collapse:collapse;width:100%;min-width:860px;font-size:15px;line-height:1.45}
+.tbl th{text-align:left;font-weight:500;color:#c8c4ba;padding:16px}
+.tbl th:first-child,.tbl td:first-child{padding-left:0;width:210px}
+.tbl td{padding:16px;border-top:1px solid #3a3c42;vertical-align:top}
+.tbl td b{font-family:'Inter Tight',sans-serif;font-size:18px;font-weight:600;display:block}
+.tbl td span{color:#a9a59b;font-size:14px}
+
+/* voorbeeldles */
+.les{flex:1 1 520px;background:var(--white);border:1px solid var(--line);border-radius:16px;padding:32px;display:flex;flex-direction:column;gap:20px}
+.uitleg{border-left:3px solid var(--green);padding-left:18px;display:flex;flex-direction:column;gap:12px}
+.play{align-self:flex-start;font:inherit;font-weight:600;font-size:15px;background:var(--green);color:#fff;border:0;border-radius:10px;padding:11px 18px;cursor:pointer}
+.play:hover{background:var(--green-d)}
+.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.opt{font:inherit;font-size:17px;font-weight:500;text-align:left;padding:14px 16px;border-radius:10px;cursor:pointer;background:#fff;border:1px solid #cfc9bc;color:var(--ink)}
+.opt:hover{border-color:var(--ink)}
+.opt.ok{background:var(--green-l);border-color:var(--green);color:var(--green-d)}
+.opt.no{background:var(--red-l);border-color:#a3402c;color:var(--red)}
+.fb{border-radius:10px;padding:14px 16px;font-size:16px}
+.fb.ok{background:var(--green-l);color:var(--green-d)}.fb.no{background:var(--red-l);color:var(--red)}
+
+/* voet */
+.foot{background:var(--ink);color:#c8c4ba;font-size:15px}
+.foot .wrap{padding-top:48px;padding-bottom:48px;display:flex;flex-wrap:wrap;gap:32px;justify-content:space-between}
+.foot .wm{color:#fff;font-size:22px}.foot .wm i{color:#7fbfa9}
+.foot b{color:#fff;font-weight:600;display:block;margin-bottom:4px}
+.foot a{color:#c8c4ba}.foot a:hover{color:#fff}
+.foot .col{display:flex;flex-direction:column;gap:4px;max-width:300px}
+.foot .en{flex-basis:100%;border-top:1px solid #3a3c42;padding-top:20px;font-size:14px;color:#a9a59b}
+@media (max-width:720px){.top nav{order:3;flex:1 1 100%;justify-content:flex-start;flex-wrap:nowrap;overflow-x:auto;gap:22px;padding-bottom:2px}.top .btn.s{margin-left:auto}.top nav a{white-space:nowrap}}

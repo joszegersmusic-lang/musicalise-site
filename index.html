@@ -3,63 +3,191 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Musicalise – Musicalise your life</title>
-<meta name="description" content="Musicalise is een app om muziek te leren: muziektheorie, gehoortraining en muziekgeschiedenis in een gedegen leerplan, speels als een spel. Voor jong en oud. Binnenkort verkrijgbaar.">
+<title>Musicalise – muziektheorie, gehoor, ritme en geschiedenis in één leerlijn</title>
+<meta name="description" content="Musicalise helpt muzikanten van elke leeftijd begrijpen wat ze spelen: theorie, gehoor, ritme en geschiedenis in één doorlopende leerlijn, van eerste muziekles tot het conservatorium.">
 <link rel="canonical" href="https://www.musicalise.nl/">
-<meta name="theme-color" content="#0d0c1f">
+<meta name="theme-color" content="#f7f5f0">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Musicalise">
+<meta property="og:description" content="Theorie, gehoor, ritme en geschiedenis in één doorlopende leerlijn, van eerste muziekles tot het conservatorium.">
+<meta property="og:url" content="https://www.musicalise.nl/">
+<meta property="og:locale" content="nl_NL">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%234f42e3'/%3E%3Cpath d='M16 46V20l16 16 16-16v26' fill='none' stroke='%23fff' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M16 53h32' stroke='%23ffd45c' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="/style.css">
+<link rel="preload" href="/fonts/inter-tight-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/site.css">
 </head>
 <body>
 <a class="skip" href="#main">Naar de inhoud</a>
-<header class="nav"><div class="wrap"><a class="logo" href="/" aria-label="Musicalise, naar de start"><svg viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5b4ef0"/><stop offset="1" stop-color="#7838e8"/></linearGradient></defs><rect width="64" height="64" rx="16" fill="url(#lg)"/><path d="M16 46V20l16 16 16-16v26" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><path d="M16 53h32" stroke="#ffd45c" stroke-width="4" stroke-linecap="round"/></svg><span class="wm"><b>Music</b><i>alise</i></span></a><a class="l x" href="/" aria-current="page">Start</a><a class="l" href="/support.html">Support</a><a class="l" href="/privacy.html">Privacy</a></div></header>
+
+<header class="top"><div class="wrap">
+<a class="wm" href="/" aria-label="Musicalise, naar de start">Music<i>alise</i></a>
+<nav aria-label="Hoofdmenu">
+<a href="#app">De app</a>
+<a href="#leerlijn">Leerlijn</a>
+<a href="#voorwie">Voor wie</a>
+<a href="#premium">Gratis en Premium</a>
+<a href="/support.html">Contact</a>
+</nav>
+<a class="btn s" href="#download">Download</a>
+</div></header>
+
 <main id="main">
-<div class="hero"><div class="aura" aria-hidden="true"><span class="a1"></span><span class="a2"></span><span class="a3"></span></div>
-<div class="vibe" aria-hidden="true"><span class="v1"><svg viewBox="0 0 24 24"><path d="M14 17V4.5c2.4.4 4.3 1.9 5 4.4"/><ellipse cx="10.6" cy="17.4" rx="3.6" ry="2.7" transform="rotate(-20 10.6 17.4)"/></svg></span><span class="v2"><svg viewBox="0 0 24 24"><path d="M8.5 17V5.5l11-2.5v12"/><path d="M8.5 9l11-2.5"/><ellipse cx="5.6" cy="17.3" rx="3.2" ry="2.4" transform="rotate(-20 5.6 17.3)"/><ellipse cx="16.6" cy="15.3" rx="3.2" ry="2.4" transform="rotate(-20 16.6 15.3)"/></svg></span><span class="v3"><svg viewBox="0 0 24 24"><path d="M14 17V4.5c2.4.4 4.3 1.9 5 4.4"/><ellipse cx="10.6" cy="17.4" rx="3.6" ry="2.7" transform="rotate(-20 10.6 17.4)"/></svg></span><span class="v4"><svg viewBox="0 0 24 24"><path d="M14 17V4.5c2.4.4 4.3 1.9 5 4.4"/><ellipse cx="10.6" cy="17.4" rx="3.6" ry="2.7" transform="rotate(-20 10.6 17.4)"/></svg></span><span class="v5"><svg viewBox="0 0 24 24"><path d="M8.5 17V5.5l11-2.5v12"/><path d="M8.5 9l11-2.5"/><ellipse cx="5.6" cy="17.3" rx="3.2" ry="2.4" transform="rotate(-20 5.6 17.3)"/><ellipse cx="16.6" cy="15.3" rx="3.2" ry="2.4" transform="rotate(-20 16.6 15.3)"/></svg></span></div><div class="toast" aria-hidden="true"><span class="ts"><svg viewBox="0 0 24 24"><path d="M12 2.8l2.8 5.7 6.3.9-4.55 4.43 1.07 6.27L12 17.1l-5.62 2.97 1.07-6.27L2.9 9.4l6.3-.9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2.8l2.8 5.7 6.3.9-4.55 4.43 1.07 6.27L12 17.1l-5.62 2.97 1.07-6.27L2.9 9.4l6.3-.9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2.8l2.8 5.7 6.3.9-4.55 4.43 1.07 6.27L12 17.1l-5.62 2.97 1.07-6.27L2.9 9.4l6.3-.9z"/></svg></span>Goed gespeeld!</div>
-<div class="wrap">
-<span class="eyebrow rv">Binnenkort in de App Store</span>
-<h1 class="rv">Musicalise<br><span class="g">your life.</span></h1>
-<p class="lead rv">Muziek echt begrijpen, in korte lessen op je telefoon of tablet. Voor jong en oud, voor wie net begint en voor wie verder wil.</p>
-<div class="ctas rv"><a class="btn p" href="mailto:info@musicalise.nl?subject=Houd%20me%20op%20de%20hoogte%20van%20Musicalise"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M3.5 7l8.5 6 8.5-6"/></svg>Houd me op de hoogte</a><a class="btn s" href="/support.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.3-1 .9-1 1.7"/><path d="M12 17h.01"/></svg>Vragen en contact</a></div>
-<svg class="staff rv" viewBox="0 -6 1120 96" preserveAspectRatio="xMinYMid slice" aria-hidden="true"><line x1="0" x2="1120" y1="18" y2="18"/><line x1="0" x2="1120" y1="30" y2="30"/><line x1="0" x2="1120" y1="42" y2="42"/><line x1="0" x2="1120" y1="54" y2="54"/><line x1="0" x2="1120" y1="66" y2="66"/><g class="n"><line class="st" x1="78.2" y1="60" x2="78.2" y2="22"/><ellipse cx="70" cy="60" rx="9.5" ry="6.8" transform="rotate(-20 70 60)"/></g><g class="n"><line class="st" x1="148.2" y1="54" x2="148.2" y2="16"/><ellipse cx="140" cy="54" rx="9.5" ry="6.8" transform="rotate(-20 140 54)"/></g><g class="n"><line class="st" x1="218.2" y1="48" x2="218.2" y2="10"/><ellipse cx="210" cy="48" rx="9.5" ry="6.8" transform="rotate(-20 210 48)"/></g><g class="n"><line class="st" x1="288.2" y1="42" x2="288.2" y2="4"/><ellipse cx="280" cy="42" rx="9.5" ry="6.8" transform="rotate(-20 280 42)"/></g><g class="n"><line class="st" x1="358.2" y1="48" x2="358.2" y2="10"/><ellipse cx="350" cy="48" rx="9.5" ry="6.8" transform="rotate(-20 350 48)"/></g><g class="n"><line class="st" x1="411.8" y1="36" x2="411.8" y2="74"/><ellipse cx="420" cy="36" rx="9.5" ry="6.8" transform="rotate(-20 420 36)"/></g><g class="n"><line class="st" x1="481.8" y1="30" x2="481.8" y2="68"/><ellipse cx="490" cy="30" rx="9.5" ry="6.8" transform="rotate(-20 490 30)"/></g><g class="n"><line class="st" x1="551.8" y1="36" x2="551.8" y2="74"/><ellipse cx="560" cy="36" rx="9.5" ry="6.8" transform="rotate(-20 560 36)"/></g><g class="n"><line class="st" x1="638.2" y1="42" x2="638.2" y2="4"/><ellipse cx="630" cy="42" rx="9.5" ry="6.8" transform="rotate(-20 630 42)"/></g><g class="n"><line class="st" x1="708.2" y1="48" x2="708.2" y2="10"/><ellipse cx="700" cy="48" rx="9.5" ry="6.8" transform="rotate(-20 700 48)"/></g><g class="n"><line class="st" x1="778.2" y1="54" x2="778.2" y2="16"/><ellipse cx="770" cy="54" rx="9.5" ry="6.8" transform="rotate(-20 770 54)"/></g><g class="n"><line class="st" x1="848.2" y1="48" x2="848.2" y2="10"/><ellipse cx="840" cy="48" rx="9.5" ry="6.8" transform="rotate(-20 840 48)"/></g><g class="n"><line class="st" x1="918.2" y1="42" x2="918.2" y2="4"/><ellipse cx="910" cy="42" rx="9.5" ry="6.8" transform="rotate(-20 910 42)"/></g><g class="n"><line class="st" x1="971.8" y1="36" x2="971.8" y2="74"/><ellipse cx="980" cy="36" rx="9.5" ry="6.8" transform="rotate(-20 980 36)"/></g><g class="n"><line class="st" x1="1058.2" y1="42" x2="1058.2" y2="4"/><ellipse cx="1050" cy="42" rx="9.5" ry="6.8" transform="rotate(-20 1050 42)"/></g></svg>
-</div></div>
-<div class="glass">
-<section><div class="wrap">
-<p class="kicker rv">Drie vakken, één leerplan</p>
-<h2 class="rv">Alles wat een muzikant wil begrijpen.</h2>
-<div class="grid">
-<article class="card rv"><div class="ic t"><svg viewBox="0 0 24 24"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5A2.5 2.5 0 0 0 6.5 23H20v-5"/><path d="M9 8h7M9 12h5"/></svg></div><h3>Muziektheorie</h3><p>Van notenlezen en ritme tot harmonie en vormleer, stap voor stap.</p></article>
-<article class="card rv"><div class="ic e"><svg viewBox="0 0 24 24"><path d="M6 15a6 6 0 1 1 12 0c0 3-2 3.5-3 5s-1.5 3-4 3"/><path d="M9.5 14a2.5 2.5 0 1 1 5 0"/></svg></div><h3>Gehoortraining</h3><p>Intervallen, toonladders, akkoorden en ritme herkennen. Hoor wat je leest, en lees wat je hoort.</p></article>
-<article class="card rv"><div class="ic g"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><h3>Muziekgeschiedenis</h3><p>Componisten en stijlen, in de tijd waarin ze leefden.</p></article>
+
+<section class="hero"><div class="wrap row">
+<div class="hero-l stack" style="gap:28px">
+<h1>Musicalise helpt muzikanten van elke leeftijd begrijpen wat ze spelen: theorie, gehoor, ritme en geschiedenis in één doorlopende leerlijn, van eerste muziekles tot het conservatorium.</h1>
+<p class="meta">Ontwikkeld door een docent van het conservatorium. Binnenkort voor iPhone, iPad en Android.</p>
+<div class="ctas" id="download">
+<a class="btn" href="mailto:info@musicalise.nl?subject=Houd%20me%20op%20de%20hoogte%20van%20Musicalise">Binnenkort in de App Store</a>
+<a class="btn o" href="mailto:info@musicalise.nl?subject=Houd%20me%20op%20de%20hoogte%20van%20Musicalise">Binnenkort op Google Play</a>
+</div>
+</div>
+<div class="hero-r">
+<div class="photo"><img src="/img/viool.webp" alt="Handen op een viool" width="390" height="844"></div>
+<div class="phone" style="width:210px"><img src="/img/app-vandaag.webp" alt="Musicalise: het scherm Vandaag, met de volgende stap in het leerpad" width="600" height="1304"></div>
+</div>
+</div></section>
+
+<section class="band sec-s"><div class="wrap cols">
+<div><h2>Wat het is</h2><p class="txt">Een app met korte lessen, oefeningen en proefexamens in muziektheorie, gehoortraining, ritme en muziekgeschiedenis. Alles werkt zonder internet, zonder reclame en zonder account.</p></div>
+<div><h2>Waarom</h2><p class="txt">Wie begrijpt wat hij speelt, speelt beter: zuiverder, ritmisch vaster en met meer gevoel voor stijl. Theorie hoort daarom niet in een boek, maar in je oren en vingers.</p></div>
+<div><h2>Voor wie</h2><p class="txt">Leerlingen van muziekschool en vereniging, volwassen muzikanten in klassiek, pop en jazz, studenten op weg naar het conservatorium, en kinderen vanaf zeven jaar.</p></div>
+</div></section>
+
+<section id="app" class="sec" style="padding-bottom:40px"><div class="wrap row" style="align-items:flex-start;gap:64px">
+<div class="stack" style="flex:1 1 380px">
+<h2 class="h2">Zo leer je met Musicalise</h2>
+<p class="txt">Elke stap in de leerlijn begint met een uitleg van een minuut. Notenbalken, akkoorden en toonladders klinken als je ze aantikt, zodat je hoort wat je leest. Pas daarna komen de vragen, en bij elke fout zie je meteen waarom.</p>
+<p class="txt">Daarna hoor je het onderwerp terug in de gehoortraining en in een echt muziekstuk uit het klassieke of het jazzrepertoire, met een luistertip. Wat je bijna vergeet, komt vanzelf terug op het moment dat het nodig is.</p>
+<p class="txt">Een instaptoets bepaalt waar je begint. Je kiest je instrument en de leerlijn past zich aan: een trombonist leest eerst de bassleutel, een klarinettist leert transponeren, een slagwerker krijgt meer ritme.</p>
+</div>
+<div style="flex:1 1 460px;display:flex;gap:20px;justify-content:center">
+<div class="phone" style="width:min(220px,44vw)"><img src="/img/app-uitleg.webp" alt="Het tabblad Uitleg met korte lessen" width="600" height="1304" loading="lazy"></div>
+<div class="phone" style="width:min(220px,44vw);margin-top:64px"><img src="/img/app-leerpad.webp" alt="Het leerpad met stappen per niveau" width="600" height="1304" loading="lazy"></div>
+</div>
+</div></section>
+
+<section class="sec" style="padding-top:56px"><div class="wrap stack" style="gap:28px">
+<h2 class="h2">Wat er in de app zit</h2>
+<div class="list">
+<div><h3>Leerlijnen Klassiek, Pop en Jazz</h3><p class="txt">Drie routes door dezelfde stof, elk met eigen voorbeelden en eigen repertoire.</p></div>
+<div><h3>Gehoortraining</h3><p class="txt">Intervallen, toonladders, akkoorden, harmonie en ritme, met de klank van echte instrumenten.</p></div>
+<div><h3>Ritmetrainer</h3><p class="txt">Lezen, naspelen en meetikken, van de eerste kwartnoot tot kwintolen en metrische modulatie.</p></div>
+<div><h3>Zuiver spelen</h3><p class="txt">Speel een toonladder op je instrument en zie per noot hoeveel cent je te hoog of te laag zit.</p></div>
+<div><h3>Noten lezen op je instrument</h3><p class="txt">Er verschijnt een noot, jij speelt hem, de app luistert mee. In de juiste sleutel en stemming.</p></div>
+<div><h3>Muziekgeschiedenis</h3><p class="txt">Stijlperiodes en componisten met schilderijen uit hun tijd, en luistervragen bij bekende werken.</p></div>
+<div><h3>Proefexamens</h3><p class="txt">Per niveau, zonder klok, met een nabespreking van elke fout en een balk die laat zien hoe ver je bent.</p></div>
+<div><h3>Opdrachten en samen spelen</h3><p class="txt">Een docent stuurt een opdracht als link of QR-code. In de repetitie speel je een groepsquiz op één scherm.</p></div>
+</div>
+</div></section>
+
+<section id="leerlijn" class="dark sec"><div class="wrap stack" style="gap:32px">
+<div class="row" style="gap:24px 64px;align-items:flex-end">
+<h2 class="h2" style="flex:1 1 420px">Zes niveaus, van de eerste muziekles tot de masteropleiding</h2>
+<p class="lead2" style="flex:1 1 380px">Alle vakken groeien tegelijk mee. Wie de muziekschool doorloopt, vindt hier dezelfde opbouw terug; wie verder wil, kan door tot analyse, complexe harmonie en metrische modulatie.</p>
+</div>
+<div class="tbl" role="region" aria-label="De zes niveaus per vak" tabindex="0">
+<table>
+<thead><tr><th scope="col">Niveau</th><th scope="col">Theorie</th><th scope="col">Gehoor</th><th scope="col">Ritme</th><th scope="col">Geschiedenis</th></tr></thead>
+<tbody>
+<tr><td><b>Starter</b><span>eerste jaren muziekschool</span></td><td>notenbalk, sleutels, maat en tel</td><td>hoog en laag, stap of sprong</td><td>kwart tot 6/8</td><td>instrumenten en bekende componisten</td></tr>
+<tr><td><b>Beginner</b><span>op weg op de muziekschool</span></td><td>kruis en mol, majeur en voortekens</td><td>majeur of mineur, kleine intervallen</td><td>zestienden en opmaat</td><td>barok en klassiek</td></tr>
+<tr><td><b>Gevorderd</b><span>gevorderde leerling</span></td><td>intervallen, mineur, drieklanken</td><td>alle intervallen, drieklanken</td><td>syncope, triool en 7/8</td><td>romantiek</td></tr>
+<tr><td><b>Expert</b><span>klaar voor de vooropleiding</span></td><td>kwintencirkel, septiemakkoorden, cadensen</td><td>septiemakkoorden en cadensen</td><td>tuplets en maatwisselingen</td><td>twintigste eeuw en blaasmuziek</td></tr>
+<tr><td><b>Professional</b><span>conservatorium, bachelor</span></td><td>harmonie, functies, kerktoonladders</td><td>akkoordprogressies</td><td>kwintolen en 16e-maten</td><td>stijl en context</td></tr>
+<tr><td><b>Master</b><span>conservatorium, master</span></td><td>analyse en vormleer</td><td>complexe harmonie en modulatie</td><td>metrische modulatie, hoog tempo</td><td>werken in hun tijd</td></tr>
+</tbody></table>
+</div>
+<p class="lead2" style="max-width:760px">Elke stap volgt dezelfde gang: uitleg, oefenen, horen, een echt muziekstuk. Na vier of vijf stappen een tussentoets, aan het eind van elk niveau een proefexamen. Ken je iets al, dan spring je vooruit.</p>
+</div></section>
+
+<section class="sec"><div class="wrap row" style="align-items:flex-start">
+<div class="stack" style="flex:1 1 340px">
+<h2 class="h2">Probeer een les</h2>
+<p class="txt">Zo begint een les over intervallen in de app: een korte uitleg die je kunt laten klinken, daarna een vraag.</p>
+</div>
+<div class="les">
+<div class="uitleg">
+<p>Een <b>interval</b> is de afstand tussen twee tonen. Tel de lettertrappen, de eerste toon telt mee: c–d–e is drie trappen, dus een <b>terts</b>. Van c tot f is een <b>kwart</b>, van c tot g een <b>kwint</b>.</p>
+<button class="play" type="button" id="playCG">Speel c en g</button>
+</div>
+<h3 style="font-size:22px" id="vraag">Welk interval is c–g?</h3>
+<div class="opts" role="group" aria-labelledby="vraag">
+<button class="opt" type="button" data-i="0">Terts</button>
+<button class="opt" type="button" data-i="1">Kwart</button>
+<button class="opt" type="button" data-i="2">Kwint</button>
+<button class="opt" type="button" data-i="3">Sext</button>
+</div>
+<p class="fb" id="fb" role="status" hidden></p>
+</div>
+</div></section>
+
+<section id="voorwie" class="band sec"><div class="wrap stack" style="gap:28px">
+<h2 class="h2">Voor wie</h2>
+<div class="list">
+<div><h3>Leerlingen</h3><p class="txt">Haal je theorie-examen met tien minuten per dag. Je ziet steeds hoe dicht je bij je doel bent.</p></div>
+<div><h3>Docenten en dirigenten</h3><p class="txt">Geef een opdracht mee als link of QR-code en zie wat je leerlingen thuis hebben gedaan.</p></div>
+<div><h3>Volwassen muzikanten</h3><p class="txt">Opfrissen of verdiepen, in klassiek, pop of jazz, in je eigen tempo.</p></div>
+<div><h3>Vooropleiding en conservatorium</h3><p class="txt">Gehoor, harmonie en analyse op het niveau van toelating, bachelor en master.</p></div>
+<div><h3>Muziekscholen en verenigingen</h3><p class="txt">Eén app voor alle leerlingen, die aansluit op je eigen opleiding. Zonder accounts. <a href="mailto:info@musicalise.nl">Neem contact op</a>.</p></div>
+<a class="item" href="#junior"><h3>Kinderen en ouders</h3><p class="txt">Junior: een eigen leerlijn voor kinderen vanaf zeven jaar, met voorlezen.</p></a>
+</div>
+</div></section>
+
+<section id="junior" class="sec"><div class="wrap row">
+<div style="flex:1 1 440px;display:flex;justify-content:center;gap:18px">
+<div class="phone" style="width:min(200px,42vw)"><img src="/img/app-junior-reis.webp" alt="Junior: de reis langs eilanden" width="600" height="1304" loading="lazy"></div>
+<div class="phone" style="width:min(200px,42vw);margin-top:56px"><img src="/img/app-junior-spelen.webp" alt="Junior: spelen op de piano met de notenbalk erboven" width="600" height="1304" loading="lazy"></div>
+</div>
+<div class="stack" style="flex:1 1 420px">
+<h2 class="h2">Junior, vanaf zeven jaar</h2>
+<p class="txt">Kinderen beginnen bij nul. Op een reis langs eilanden leren ze noten lezen, ritmes tikken, luisteren en spelen op piano, xylofoon of trom. Pip leest alles voor, dus ook wie nog niet goed leest kan meedoen.</p>
+<p class="txt">Ouders bepalen de instellingen achter een ouderpoort en zien wat hun kind heeft geoefend. Er is geen reclame en er gaat niets van het toestel af.</p>
+</div>
+</div></section>
+
+<section id="premium" class="band sec" style="border-bottom:0"><div class="wrap row" style="align-items:flex-start">
+<div class="stack" style="flex:1 1 320px;gap:14px">
+<h2 class="h2">Gratis en Premium</h2>
+<p class="txt">Je kunt gratis beginnen en gratis blijven. Premium is voor wie elke dag meer wil oefenen. In geen van beide zit reclame.</p>
+</div>
+<div class="stack" style="flex:1 1 300px;gap:10px"><h3 style="font-size:21px">Gratis</h3><p class="txt">Vijf oefeningen per dag, alle uitleg met voorlezen, de instaptoets, de dagelijkse uitdaging, één proefexamen per niveau, opdrachten van je docent, en het stemapparaat, de metronoom en de piano.</p></div>
+<div class="stack" style="flex:1 1 300px;gap:10px"><h3 style="font-size:21px">Premium</h3><p class="txt">Onbeperkt oefenen, alle proefexamens met nabespreking, Zuiver spelen, alle niveaus van de trainers en spellen, het voortgangsrapport en de hele Junior-reis.</p></div>
+</div></section>
+
+<section class="sec" style="border-top:1px solid var(--line)"><div class="wrap"><div class="stack" style="max-width:820px;gap:16px">
+<h2 class="h2">Ontwikkeld door een docent van het conservatorium</h2>
+<p class="txt">Musicalise is ontwikkeld door Jos Zegers, docent aan het conservatorium. De leerlijn volgt de opbouw van het Nederlandse muziekonderwijs, en elke vraag in de app is gekoppeld aan de uitleg die eraan voorafgaat.</p>
 </div></div></section>
-<section class="how"><div class="wrap">
-<p class="kicker rv">Zo leer je met Musicalise</p>
-<h2 class="rv">Gedegen als een leerplan.<br><span class="gr">Speels als een spel.</span></h2>
-<div class="feat">
-<article class="panel rv"><div class="steps" aria-hidden="true"><span>A</span><span>B</span><span>C</span><span>D</span></div>
-<h3>Een gedegen leerplan</h3>
-<p>Opgezet door een conservatoriumdocent en opgebouwd langs de muziekexamens A tot en met D. Elke les bouwt voort op de vorige.</p>
-<ul class="ticks"><li>Korte uitleg, daarna meteen oefenen</li><li>Bij een fout direct de uitleg erbij</li><li>Herhaling op het moment dat je het dreigt te vergeten</li></ul></article>
-<article class="panel rv"><div class="stars" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2.8l2.8 5.7 6.3.9-4.55 4.43 1.07 6.27L12 17.1l-5.62 2.97 1.07-6.27L2.9 9.4l6.3-.9z"/></svg><svg class="big" viewBox="0 0 24 24"><path d="M12 2.8l2.8 5.7 6.3.9-4.55 4.43 1.07 6.27L12 17.1l-5.62 2.97 1.07-6.27L2.9 9.4l6.3-.9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2.8l2.8 5.7 6.3.9-4.55 4.43 1.07 6.27L12 17.1l-5.62 2.97 1.07-6.27L2.9 9.4l6.3-.9z"/></svg><span class="lvl">Niveau omhoog</span></div>
-<h3>Leren als een spel</h3>
-<p>Korte rondes, sterren verdienen en zien hoe je niveau groeit. Elk succes wordt gevierd, dus je wilt steeds nog één les.</p>
-<ul class="ticks"><li>Sterren en een niveau dat met je meegroeit</li><li>Duel tegen een vriend</li><li>Groepsquiz voor de klas of het orkest</li></ul></article>
-</div>
-<article class="panel junior rv"><div class="ic j"><svg viewBox="0 0 24 24"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/></svg></div>
-<div><h3>Ook voor jonge muzikanten</h3><p>Musicalise Junior is een eigen, kindvriendelijke reis voor muzikanten vanaf 7 jaar. Pip leest voor, dus ook wie nog niet goed leest kan meedoen. Ouders bepalen de instellingen.</p></div></article>
-</div></section>
-<section class="band"><div class="wrap">
-<h2 class="rv">Rustig leren, zonder ruis.</h2>
-<ul class="pills rv"><li><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Geen account nodig</li><li><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Geen reclame</li><li><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Werkt zonder internet</li><li><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Je gegevens blijven op je toestel</li></ul>
-</div></section>
-<section><div class="wrap maker rv">
-<div class="mono" aria-hidden="true">JZ</div>
-<div><p class="kicker">Gemaakt door</p><h2>Jos Zegers</h2><p>Dirigent en hoofdvakdocent harmonie- en fanfaredirectie aan het Conservatorium Maastricht. Musicalise brengt wat hij in de repetitiezaal en de lesruimte doorgeeft naar je telefoon.</p></div>
-</div></section>
-<section style="padding-top:0"><div class="wrap"><p class="meta" lang="en">Musicalise is a Dutch-language music learning app by Jos Zegers Music (the Netherlands). Support: <a href="/support.html">support page</a> · Privacy: <a href="/privacy.html">privacy policy</a> · Contact: <a href="mailto:info@musicalise.nl">info@musicalise.nl</a>.</p></div></section>
-</div>
+
 </main>
-<footer><div class="wrap"><span>© 2026 Jos Zegers Music · KvK 14129062 · <a href="mailto:info@musicalise.nl">info@musicalise.nl</a> · Foto: MART PRODUCTION via Pexels</span><nav><a href="/support.html">Support</a><a href="/privacy.html">Privacy</a><a href="/voorwaarden.html">Voorwaarden</a><span>Geen cookies, geen trackers</span></nav></div></footer>
-<script>(function(){var els=document.querySelectorAll('.rv');if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return}var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px'});els.forEach(function(e){io.observe(e)})})();</script>
+
+<footer class="foot"><div class="wrap">
+<div class="col"><a class="wm" href="/">Music<i>alise</i></a><span>Musicalise your life</span></div>
+<div class="col"><b>Contact</b><a href="mailto:info@musicalise.nl">info@musicalise.nl</a><span>Jos Zegers Music, Voerendaal</span><span>KvK 14129062</span></div>
+<div class="col"><b>Meer</b><a href="/support.html">Support</a><a href="/privacy.html">Privacy</a><a href="/voorwaarden.html">Voorwaarden</a></div>
+<div class="col"><b>Geen cookies, geen trackers</b><span>Je voortgang blijft op je eigen toestel.</span><span>Foto: MART PRODUCTION via Pexels</span></div>
+<p class="en" lang="en">Musicalise is a Dutch-language music learning app by Jos Zegers Music (the Netherlands): music theory, ear training, rhythm and music history in one learning path. Support: <a href="/support.html">support page</a> · Privacy: <a href="/privacy.html">privacy policy</a> · Contact: <a href="mailto:info@musicalise.nl">info@musicalise.nl</a>.</p>
+<p class="en" style="border:0;padding-top:0">© 2026 Jos Zegers Music</p>
+</div></footer>
+
+<script>
+(function(){
+  var opts=document.querySelectorAll('.opt'),fb=document.getElementById('fb');
+  opts.forEach(function(b){b.addEventListener('click',function(){
+    var i=+b.getAttribute('data-i');
+    opts.forEach(function(o){o.classList.remove('ok','no')});
+    opts[2].classList.add('ok'); if(i!==2)b.classList.add('no');
+    fb.hidden=false; fb.className='fb '+(i===2?'ok':'no');
+    fb.innerHTML='<b>'+(i===2?'Goed.':'Net niet.')+'</b> c, d, e, f, g: vijf lettertrappen, dus een kwint. In de app volgen nu nog elf vragen en een luisteroefening.';
+  })});
+  var ctx=null;
+  function tone(f,t0,d){var o=ctx.createOscillator(),g=ctx.createGain();o.type='triangle';o.frequency.value=f;g.gain.setValueAtTime(0.0001,t0);g.gain.exponentialRampToValueAtTime(0.25,t0+0.02);g.gain.exponentialRampToValueAtTime(0.0001,t0+d);o.connect(g);g.connect(ctx.destination);o.start(t0);o.stop(t0+d+0.05)}
+  document.getElementById('playCG').addEventListener('click',function(){
+    try{var C=window.AudioContext||window.webkitAudioContext;if(!ctx)ctx=new C();if(ctx.state==='suspended')ctx.resume();
+      var t=ctx.currentTime+0.05;tone(261.63,t,0.9);tone(392,t+0.9,0.9);tone(261.63,t+1.9,1.2);tone(392,t+1.9,1.2)}catch(e){}
+  });
+})();
+</script>
 </body>
 </html>
