@@ -1,16 +1,15 @@
-/* Musicalise – startpagina (7-12-2026, warmere stijl van de omslagfoto). Eigen lettertypen, geen bronnen van buiten. */
-@font-face{font-family:Inter;font-weight:400;font-style:normal;font-display:swap;src:url(/fonts/inter-latin-400-normal.woff2) format('woff2')}
-@font-face{font-family:Inter;font-weight:500;font-style:normal;font-display:swap;src:url(/fonts/inter-latin-500-normal.woff2) format('woff2')}
-@font-face{font-family:Inter;font-weight:600;font-style:normal;font-display:swap;src:url(/fonts/inter-latin-600-normal.woff2) format('woff2')}
-@font-face{font-family:'Inter Tight';font-weight:600;font-style:normal;font-display:swap;src:url(/fonts/inter-tight-latin-600-normal.woff2) format('woff2')}
-@font-face{font-family:'Inter Tight';font-weight:700;font-style:normal;font-display:swap;src:url(/fonts/inter-tight-latin-700-normal.woff2) format('woff2')}
+/* Musicalise – startpagina (7-12-2026, warmere stijl van de omslagfoto). Eigen lettertypen (sinds 9-12-2026 zoals de app: koppen Vollkorn, tekst Figtree), geen bronnen van buiten. */
+@font-face{font-family:Figtree;font-weight:400;font-style:normal;font-display:swap;src:url(/fonts/figtree-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:Figtree;font-weight:500;font-style:normal;font-display:swap;src:url(/fonts/figtree-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:Figtree;font-weight:600;font-style:normal;font-display:swap;src:url(/fonts/figtree-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:Vollkorn;font-weight:700;font-style:normal;font-display:swap;src:url(/fonts/vollkorn-latin-700-normal.woff2) format('woff2')}
 
 :root{--paper:#f7f5f0;--white:#fff;--ink:#1a1c20;--text:#3d4048;--muted:#5a5d66;--line:#e3dfd6;--line2:#d9d4c8;--green:#1d5c4b;--green-d:#123d32;--green-dd:#0d2c24;--green-l:#e4ede8;--red-l:#f6e6e2;--red:#7a2a1b;color-scheme:light}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
-h1,h2,h3{font-family:'Inter Tight',Inter,system-ui,sans-serif;font-weight:600;letter-spacing:-.02em;margin:0;line-height:1.15}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 Figtree,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:Vollkorn,Georgia,'Times New Roman',serif;font-weight:700;letter-spacing:-.005em;font-variant-numeric:lining-nums;margin:0;line-height:1.15}
 p{margin:0}
 a{color:var(--green)}a:hover{color:var(--green-d)}
 img{max-width:100%;height:auto;display:block}
@@ -32,7 +31,7 @@ img{max-width:100%;height:auto;display:block}
 /* kop */
 .top{border-bottom:1px solid var(--line)}
 .top .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:16px 26px;padding-top:20px;padding-bottom:20px}
-.wm{font-family:'Inter Tight',sans-serif;font-weight:700;font-size:24px;letter-spacing:-.02em;text-decoration:none;color:var(--ink)}
+.wm{font-family:Vollkorn,Georgia,serif;font-weight:700;font-size:26px;letter-spacing:-.005em;text-decoration:none;color:var(--ink)}
 .wm i{font-style:normal;color:var(--green)}
 .brand{display:flex;flex-direction:column;text-decoration:none;line-height:1.1}
 .brand .tag{font-size:13px;font-weight:500;color:var(--muted);margin-top:3px}
@@ -46,8 +45,8 @@ img{max-width:100%;height:auto;display:block}
 
 /* opening */
 .hero{padding:72px 0 80px;overflow:hidden}
-.hero h1{font-size:clamp(38px,5.2vw,64px);line-height:1.04;letter-spacing:-.03em}
-.hero .sub{font-family:'Inter Tight',Inter,sans-serif;font-weight:600;font-size:clamp(20px,2vw,26px);letter-spacing:-.01em;color:var(--green)}
+.hero h1{font-size:clamp(38px,5.2vw,64px);line-height:1.06;letter-spacing:-.01em}
+.hero .sub{font-family:Vollkorn,Georgia,serif;font-weight:700;font-variant-numeric:lining-nums;font-size:clamp(20px,2vw,26px);letter-spacing:-.01em;color:var(--green)}
 .hero .pitch{font-size:clamp(18px,1.6vw,21px);line-height:1.55;color:var(--text);max-width:600px}
 .hero .meta{font-size:16px;color:var(--muted)}
 .ctas{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
@@ -66,7 +65,7 @@ img{max-width:100%;height:auto;display:block}
 .note .say{flex:1 1 460px;max-width:660px;gap:16px}
 .note .say p{font-size:clamp(18px,1.5vw,20px);line-height:1.6;color:var(--text)}
 .sig{display:flex;flex-direction:column;line-height:1.35;margin-top:6px}
-.sig b{font-family:'Inter Tight',Inter,sans-serif;font-weight:600;font-size:20px;color:var(--ink)}
+.sig b{font-family:Vollkorn,Georgia,serif;font-weight:700;font-variant-numeric:lining-nums;font-size:20px;color:var(--ink)}
 .sig span{font-size:15px;color:var(--muted)}
 
 /* notenbalk met Pip */
@@ -102,7 +101,7 @@ a.item:hover h3{text-decoration:underline}
 /* zes niveaus */
 .steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px;counter-reset:st}
 .steps li{counter-increment:st;background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:24px 24px 26px;display:flex;flex-direction:column;gap:6px}
-.steps li::before{content:counter(st);width:36px;height:36px;border-radius:50%;background:var(--green-l);color:var(--green-d);font-family:'Inter Tight',Inter,sans-serif;font-weight:600;font-size:18px;display:flex;align-items:center;justify-content:center;margin-bottom:8px}
+.steps li::before{content:counter(st);width:36px;height:36px;border-radius:50%;background:var(--green-l);color:var(--green-d);font-family:Vollkorn,Georgia,serif;font-weight:700;font-variant-numeric:lining-nums;font-size:18px;display:flex;align-items:center;justify-content:center;margin-bottom:8px}
 .steps h3{font-size:22px}
 .steps .who{font-size:15px;font-weight:600;color:var(--green)}
 
