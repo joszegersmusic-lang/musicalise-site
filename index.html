@@ -6,7 +6,7 @@
 <title>Musicalise – jouw personal muziekcoach voor theorie, gehoor en ritme</title>
 <meta name="description" content="Musicalise is jouw personal muziekcoach: muziektheorie, gehoor, ritme en muziekgeschiedenis in één app, met stemapparaat, metronoom en intonatietrainer. Klassiek, Jazz en Pop, van je eerste muziekles tot het conservatorium.">
 <link rel="canonical" href="https://www.musicalise.nl/">
-<meta name="theme-color" content="#f7f5f0">
+<meta name="theme-color" content="#0b1f1a">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Musicalise">
 <meta property="og:description" content="Jouw personal muziekcoach: muziektheorie, gehoor, ritme en muziekgeschiedenis in één app. Klassiek, Jazz en Pop, van je eerste muziekles tot het conservatorium.">
@@ -14,15 +14,19 @@
 <meta property="og:locale" content="nl_NL">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%234f42e3'/%3E%3Cpath d='M16 46V20l16 16 16-16v26' fill='none' stroke='%23fff' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M16 53h32' stroke='%23ffd45c' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E">
 <link rel="preload" href="/fonts/vollkorn-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="/img/viool-achtergrond.webp" media="(min-width:721px)">
+<link rel="preload" as="image" href="/img/viool.webp" media="(max-width:720px)">
 <link rel="stylesheet" href="/site.css">
 </head>
 <body>
 <a class="skip" href="#main">Naar de inhoud</a>
 <svg class="defs" aria-hidden="true"><symbol id="pip" viewBox="-10 2 104 84"><path d="M62 50 V8 C70 12 80 16 84 28" fill="none" stroke="#5b21b6" stroke-width="6" stroke-linecap="round"/><ellipse cx="41" cy="56" rx="30" ry="25" transform="rotate(-18 41 56)" fill="#7c3aed"/><ellipse cx="36" cy="49" rx="22" ry="15" transform="rotate(-18 36 49)" fill="#8b5cf6"/><circle cx="31" cy="48" r="7.5" fill="#fff"/><circle cx="51" cy="44" r="7.5" fill="#fff"/><circle cx="32.5" cy="49" r="3.6" fill="#1e1b4b"/><circle cx="52.5" cy="45" r="3.6" fill="#1e1b4b"/><circle cx="23" cy="60" r="4" fill="#f9a8d4" opacity=".8"/><circle cx="58" cy="54" r="4" fill="#f9a8d4" opacity=".8"/><path d="M33 58 Q41 67 49 58" fill="#3b0764" stroke="#3b0764" stroke-width="2" stroke-linejoin="round"/><path d="M36 61 Q41 65 46 61" fill="#f472b6"/><circle cx="-2" cy="74" r="5.5" fill="#5b21b6"/><circle cx="86" cy="64" r="5.5" fill="#5b21b6"/></symbol></svg>
 
+<div class="hero dark">
+<picture class="hero-img"><source media="(max-width:720px)" srcset="/img/viool.webp" width="972" height="2104"><img src="/img/viool-achtergrond.webp" alt="Kinderhand op de hals van een viool" width="2400" height="1380" fetchpriority="high"></picture>
 <header class="top"><div class="wrap">
 <a class="brand" href="/" aria-label="Musicalise, naar de start"><span class="wm">Music<i>alise</i></span><span class="tag">Musicalise your life</span></a>
-<nav aria-label="Hoofdmenu">
+<nav class="links" aria-label="Hoofdmenu">
 <a href="#waarom">Waarom</a>
 <a href="#app">De app</a>
 <a href="#leerlijn">Leerlijn</a>
@@ -30,43 +34,33 @@
 <a href="#premium">Gratis en Premium</a>
 <a href="/support.html">Contact</a>
 </nav>
-<a class="btn s" href="#download">Blijf op de hoogte</a>
+<a class="btn o s" href="#download">Blijf op de hoogte</a>
+<details class="menu"><summary aria-label="Menu"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 20 20" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><path d="M3 6h14M3 10h14M3 14h14"/></svg></summary>
+<nav aria-label="Menu op de telefoon">
+<a href="#waarom">Waarom</a>
+<a href="#app">De app</a>
+<a href="#leerlijn">Leerlijn</a>
+<a href="#voorwie">Voor wie</a>
+<a href="#premium">Gratis en Premium</a>
+<a href="/support.html">Contact</a>
+</nav></details>
 </div></header>
-
-<main id="main">
-
-<section class="hero"><div class="wrap row">
-<div class="hero-l stack" style="gap:20px">
+<div class="wrap hero-body">
+<div class="hero-l">
 <h1>Jouw personal muziekcoach</h1>
 <p class="sub">Klassiek, Jazz en Pop</p>
 <p class="pitch">Muziektheorie, gehoor, ritme en muziekgeschiedenis, met stemapparaat, metronoom en intonatietrainer. Alles in één app, van je eerste muziekles tot het conservatorium.</p>
 <div class="ctas" id="download">
 <a class="btn" href="mailto:info@musicalise.nl?subject=Houd%20me%20op%20de%20hoogte%20van%20Musicalise">Houd me op de hoogte</a>
-</div>
 <p class="meta">Vanaf 1 januari 2027 in de App Store en op Google Play. Gratis te downloaden en te proberen.</p>
 </div>
-<div class="duo">
-<div class="halo" aria-hidden="true"></div>
-<div class="tab"><img src="/img/ipad-vandaag.webp" alt="Musicalise op de iPad: het scherm Vandaag met je voortgang" width="1400" height="973"></div>
-<div class="phone"><img src="/img/app-leerpad.webp" alt="Musicalise op de telefoon: het leerpad met stappen per niveau" width="600" height="1298"></div>
-<svg class="pip" role="img" aria-label="Pip, de muzieknoot van Musicalise" viewBox="-10 2 104 84"><use href="#pip"/></svg>
 </div>
-</div></section>
-
-<section class="band sec-s note"><div class="wrap row">
-<div class="me"><img src="/img/jos-zegers.webp" alt="Portret van Jos Zegers" width="687" height="859"></div>
-<div class="stack say">
-<h2 class="h2">Waarom ik Musicalise maakte</h2>
-<p>Ik sta elke week voor orkesten en studenten. Wat me daar steeds opvalt: wie snapt hoe muziek in elkaar zit, speelt vrijer. Je leest sneller, je hoort waar je noot naartoe wil en je durft meer.</p>
-<p>In een repetitie is daar te weinig tijd voor, en een theorieboek gaat thuis zelden open. Daarom heb ik een coach gemaakt die in je broekzak past: tien minuten per dag, op je eigen niveau, met je oren erbij.</p>
-<p class="sig"><b>Jos Zegers</b><span>dirigent en docent aan het conservatorium</span></p>
 </div>
-</div></section>
+</div>
 
-<section id="waarom" class="sec why"><div class="wrap">
-<div class="staff" aria-hidden="true"><svg viewBox="-10 2 104 84"><use href="#pip"/></svg></div>
-<div class="row" style="align-items:flex-start">
-<div class="photo"><img src="/img/viool.webp" alt="Handen op een viool" width="972" height="2104" loading="lazy"></div>
+<main id="main">
+
+<section id="waarom" class="sec dark why"><div class="wrap row" style="align-items:flex-start">
 <div class="stack body">
 <h2 class="h2">Wat theorie je oplevert</h2>
 <p class="lead">Theorie hoort bij je instrument, net als toonladders en lange tonen. Wie weet wat er op het blad staat, heeft zijn handen en oren vrij voor de muziek.</p>
@@ -77,36 +71,35 @@
 <div><h3>Je speelt beter samen</h3><p class="txt">Je hoort wat de anderen doen en waar jouw partij in het geheel past.</p></div>
 </div>
 </div>
+<figure class="photo"><img src="/img/piano.webp" alt="Hand op de toetsen van een piano" width="720" height="1091" loading="lazy"></figure>
+</div></section>
+
+<section id="slim" class="sec paper slim"><div class="wrap row" style="align-items:stretch">
+<figure class="photo"><img src="/img/trompet.webp" alt="Handen op de ventielen van een trompet" width="760" height="1119" loading="lazy"></figure>
+<div class="stack body">
+<h2 class="h2">Muziek maakt slim</h2>
+<p class="lead">Als je speelt, doe je vijf dingen tegelijk: lezen, luisteren, tellen, bewegen en voelen. Onderzoekers zien dat terug, ook buiten de muziekles.</p>
+<div class="study"><h3>Plannen, zelfbeheersing en taal</h3><p class="txt">Nederlandse onderzoekers volgden 147 basisschoolkinderen tweeënhalf jaar. De kinderen met muziekles gingen meer vooruit in plannen, zelfbeheersing en verbale intelligentie dan de kinderen zonder muziekles.</p><p class="src">Bron: <a href="https://doi.org/10.3389/fnins.2018.00103">Jaschke, Honing en Scherder, Frontiers in Neuroscience, 2018</a></p></div>
+<div class="study"><h3>Ruim een schooljaar voorsprong</h3><p class="txt">In Canada vergeleken onderzoekers de examencijfers van ruim 112.000 scholieren. Wie op school een instrument speelde, scoorde hoger voor wiskunde, natuurwetenschappen en Engels. De meest actieve muzikanten lagen gemiddeld ruim een schooljaar voor.</p><p class="src">Bron: <a href="https://doi.org/10.1037/edu0000376">Guhn, Emerson en Gouzouasis, Journal of Educational Psychology, 2019</a></p></div>
+<p class="close">Musicalise traint precies dat samenspel: je leest een ritme, hoort het, tikt het mee en speelt het op je eigen instrument.</p>
+<p class="note">Niet elk onderzoek vindt zo'n effect: een overzicht van 54 studies zag gemiddeld geen verschil in schoolprestaties (<a href="https://doi.org/10.3758/s13421-020-01060-2">Sala en Gobet, 2020</a>). Wat muziekles zeker oplevert, is muziek.</p>
 </div>
 </div></section>
 
-<section class="sec brain"><div class="wrap stack" style="gap:32px">
-<div class="stack" style="gap:16px">
-<h2 class="h2">Muziek maken zet je hele brein aan het werk</h2>
-<p class="lead">Als je speelt, doe je vijf dingen tegelijk: lezen, luisteren, tellen, bewegen en voelen. Onderzoekers kijken daarom al jaren naar wat muziekles met kinderen doet.</p>
-</div>
-<div class="facts">
-<div class="fact"><h3>Je brein groeit mee</h3><p>Bij jonge kinderen die vijftien maanden les kregen op een instrument, zagen onderzoekers veranderingen in de bouw van de hersenen. Die hingen samen met beter horen en preciezer bewegen.</p><p class="src">Bron: <a href="https://doi.org/10.1523/JNEUROSCI.5118-08.2009">Hyde e.a., Journal of Neuroscience, 2009</a></p></div>
-<div class="fact"><h3>Plannen, zelfbeheersing en taal</h3><p>In Nederlands onderzoek zijn 147 basisschoolkinderen tweeënhalf jaar gevolgd. De kinderen met muziekles gingen meer vooruit in plannen, zelfbeheersing en verbale intelligentie dan de kinderen zonder muziekles.</p><p class="src">Bron: <a href="https://doi.org/10.3389/fnins.2018.00103">Jaschke, Honing en Scherder, Frontiers in Neuroscience, 2018</a></p></div>
-<div class="fact"><h3>En maakt muziek slim?</h3><p>Daarover zijn onderzoekers het niet eens. Een groot overzicht van 54 studies vond gemiddeld geen effect op schoolprestaties. Wat muziekles zeker oplevert, is muziek: je gaat beter horen, lezen en spelen, en daar heb je je hele leven plezier van.</p><p class="src">Bron: <a href="https://doi.org/10.3758/s13421-020-01060-2">Sala en Gobet, Memory &amp; Cognition, 2020</a></p></div>
-</div>
-<p class="close">Musicalise traint precies die samenwerking: je leest een ritme, hoort het, tikt het mee en speelt het op je eigen instrument.</p>
-</div></section>
-
-<section id="app" class="sec" style="padding-bottom:40px"><div class="wrap row" style="align-items:flex-start;gap:64px">
-<div class="stack" style="flex:1 1 380px">
+<section id="app" class="sec dark stage"><div class="wrap row">
+<div class="stack" style="flex:1 1 420px">
 <h2 class="h2">Zo leer je met Musicalise</h2>
 <p class="txt">Elke stap in de leerlijn begint met een uitleg van een minuut. Notenbalken, akkoorden en toonladders klinken als je ze aantikt, zodat je hoort wat je leest. Pas daarna komen de vragen, en bij elke fout zie je meteen waarom.</p>
 <p class="txt">Daarna hoor je het onderwerp terug in de gehoortraining en in een echt muziekstuk uit het klassieke of het jazzrepertoire, met een luistertip. Wat je bijna vergeet, komt vanzelf terug op het moment dat het nodig is.</p>
 <p class="txt">Een instaptoets bepaalt waar je begint. Je kiest je instrument en de leerlijn past zich aan: een trombonist leest eerst de bassleutel, een klarinettist leert transponeren, een slagwerker krijgt meer ritme.</p>
 </div>
 <div class="duo">
-<div class="tab"><img src="/img/ipad-uitleg.webp" alt="Het tabblad Uitleg op de iPad, met korte lessen per niveau" width="1400" height="973" loading="lazy"></div>
+<div class="tab"><img src="/img/ipad-vandaag.webp" alt="Musicalise op de iPad: het scherm Vandaag met je voortgang" width="1400" height="973" loading="lazy"></div>
 <div class="phone"><img src="/img/app-les-kaart.webp" alt="Een uitlegkaart op de telefoon, met een notenvoorbeeld" width="600" height="1298" loading="lazy"></div>
 </div>
 </div></section>
 
-<section class="sec" style="padding-top:56px"><div class="wrap stack" style="gap:28px">
+<section class="sec paper"><div class="wrap stack" style="gap:28px">
 <h2 class="h2">Wat er in de app zit</h2>
 <div class="list">
 <div><h3>Leerlijnen Klassiek, Pop en Jazz</h3><p class="txt">Drie routes door dezelfde stof, elk met eigen voorbeelden en eigen repertoire.</p></div>
@@ -121,7 +114,7 @@
 </div>
 </div></section>
 
-<section id="leerlijn" class="band sec"><div class="wrap stack" style="gap:36px">
+<section id="leerlijn" class="sec dark"><div class="wrap stack" style="gap:36px">
 <div class="stack" style="gap:16px">
 <h2 class="h2">Zes niveaus, van je eerste muziekles tot de masteropleiding</h2>
 <p class="lead">Theorie, gehoor, ritme en muziekgeschiedenis groeien tegelijk met je mee. Een instaptoets bepaalt waar je begint, en wat je al kent sla je over.</p>
@@ -137,8 +130,8 @@
 <p class="txt" style="max-width:760px">In elk niveau wisselen theorie, gehoor, ritme en muziekgeschiedenis elkaar af. Na vier of vijf stappen volgt een tussentoets, en met een proefexamen test je of je het niveau beheerst.</p>
 </div></section>
 
-<section class="sec"><div class="wrap row" style="align-items:flex-start">
-<div class="stack" style="flex:1 1 340px">
+<section class="sec paper"><div class="wrap row" style="align-items:flex-start">
+<div class="stack" style="flex:1 1 320px">
 <h2 class="h2">Probeer een les</h2>
 <p class="txt">Zo begint een les over intervallen in de app: een korte uitleg die je kunt laten klinken, daarna een vraag.</p>
 </div>
@@ -158,7 +151,7 @@
 </div>
 </div></section>
 
-<section id="voorwie" class="band sec"><div class="wrap stack" style="gap:28px">
+<section id="voorwie" class="sec dark stage"><div class="wrap stack" style="gap:28px">
 <h2 class="h2">Voor wie</h2>
 <div class="list">
 <div><h3>Leerlingen</h3><p class="txt">Haal je theorie-examen met tien minuten per dag. Je ziet steeds hoe dicht je bij je doel bent.</p></div>
@@ -170,7 +163,7 @@
 </div>
 </div></section>
 
-<section id="junior" class="sec"><div class="wrap row">
+<section id="junior" class="sec paper"><div class="wrap row">
 <div class="duo">
 <div class="tab"><img src="/img/ipad-junior-reis.webp" alt="Junior op de iPad: de reis langs eilanden, met Pip" width="1400" height="973" loading="lazy"></div>
 <div class="phone"><img src="/img/app-junior-spelen.webp" alt="Junior op de telefoon: spelen op de piano met de notenbalk erboven" width="600" height="1298" loading="lazy"></div>
@@ -182,30 +175,41 @@
 </div>
 </div></section>
 
-<section id="premium" class="band sec"><div class="wrap row" style="align-items:flex-start">
+<section id="premium" class="sec dark"><div class="wrap row" style="align-items:flex-start">
 <div class="stack" style="flex:1 1 320px;gap:14px">
 <h2 class="h2">Gratis en Premium</h2>
 <p class="txt">Je kunt gratis beginnen en gratis blijven. Premium is voor wie elke dag meer wil oefenen. In geen van beide zit reclame.</p>
 </div>
-<div class="stack" style="flex:1 1 300px;gap:10px"><h3 style="font-size:21px">Gratis</h3><p class="txt">Vijf oefeningen per dag, alle uitleg, de instaptoets, de dagelijkse uitdaging, één proefexamen per niveau, opdrachten van je docent, en het stemapparaat, de metronoom en de piano.</p></div>
-<div class="stack" style="flex:1 1 300px;gap:10px"><h3 style="font-size:21px">Premium</h3><p class="txt">Onbeperkt oefenen, alle proefexamens met nabespreking, Zuiver spelen, alle niveaus van de trainers en spellen, het voortgangsrapport en de hele Junior-reis.</p></div>
+<div class="stack" style="flex:1 1 300px;gap:10px"><h3 style="font-size:23px">Gratis</h3><p class="txt">Vijf oefeningen per dag, alle uitleg, de instaptoets, de dagelijkse uitdaging, één proefexamen per niveau, opdrachten van je docent, en het stemapparaat, de metronoom en de piano.</p></div>
+<div class="stack" style="flex:1 1 300px;gap:10px"><h3 style="font-size:23px">Premium</h3><p class="txt">Onbeperkt oefenen, alle proefexamens met nabespreking, Zuiver spelen, alle niveaus van de trainers en spellen, het voortgangsrapport en de hele Junior-reis.</p></div>
 </div></section>
 
-<section class="sec-s end"><div class="wrap">
-<h2 class="h2">Vanaf 1 januari 2027 in de App Store en op Google Play</h2>
-<div class="stack" style="gap:12px;align-items:flex-start">
-<p>Gratis te downloaden en te proberen.</p>
-<a class="btn" href="mailto:info@musicalise.nl?subject=Houd%20me%20op%20de%20hoogte%20van%20Musicalise">Houd me op de hoogte</a>
+<section class="sec paper note"><div class="wrap row">
+<div class="me"><img src="/img/jos-zegers-520.webp" alt="Portret van Jos Zegers" width="520" height="650" loading="lazy"></div>
+<div class="stack say">
+<h2 class="h2">Waarom ik Musicalise maakte</h2>
+<p>Ik sta elke week voor orkesten en studenten. Wat me daar steeds opvalt: wie snapt hoe muziek in elkaar zit, speelt vrijer. Je leest sneller, je hoort waar je noot naartoe wil en je durft meer.</p>
+<p>In een repetitie is daar te weinig tijd voor, en een theorieboek gaat thuis zelden open. Daarom heb ik een coach gemaakt die in je broekzak past: tien minuten per dag, op je eigen niveau, met je oren erbij.</p>
+<p class="sig"><b>Jos Zegers</b><span>dirigent en docent aan het conservatorium</span></p>
 </div>
 </div></section>
 
+<section class="end dark">
+<div class="end-img"><img src="/img/cello.webp" alt="Snaren en kam van een cello, van dichtbij" width="970" height="882" loading="lazy"></div>
+<div class="wrap">
+<h2 class="h2">Vanaf 1 januari 2027 in de App Store en op Google Play</h2>
+<p>Gratis te downloaden en te proberen.</p>
+<a class="btn" href="mailto:info@musicalise.nl?subject=Houd%20me%20op%20de%20hoogte%20van%20Musicalise">Houd me op de hoogte</a>
+</div>
+</section>
+
 </main>
 
-<footer class="foot"><div class="wrap">
+<footer class="foot dark"><div class="wrap">
 <div class="col"><a class="wm" href="/">Music<i>alise</i></a><span>Musicalise your life</span></div>
 <div class="col"><b>Contact</b><a href="mailto:info@musicalise.nl">info@musicalise.nl</a><span>Jos Zegers Music, Voerendaal</span><span>KvK 14129062</span></div>
 <div class="col"><b>Meer</b><a href="/support.html">Support</a><a href="/privacy.html">Privacy</a><a href="/voorwaarden.html">Voorwaarden</a></div>
-<div class="col"><b>Geen cookies, geen trackers</b><span>Je voortgang blijft op je eigen toestel.</span><span>Foto: MART PRODUCTION via Pexels</span></div>
+<div class="col"><b>Geen cookies, geen trackers</b><span>Je voortgang blijft op je eigen toestel.</span><span>Foto's: MART PRODUCTION, Pavel Danilyuk en Quentin Ecrepont via Pexels</span></div>
 <p class="en" lang="en">Musicalise is a Dutch-language music learning app by Jos Zegers Music (the Netherlands): music theory, ear training, rhythm and music history in one learning path. Support: <a href="/support.html">support page</a> · Privacy: <a href="/privacy.html">privacy policy</a> · Contact: <a href="mailto:info@musicalise.nl">info@musicalise.nl</a>.</p>
 <p class="en" style="border:0;padding-top:0">© 2026 Jos Zegers Music</p>
 </div></footer>
@@ -226,6 +230,9 @@
     try{var C=window.AudioContext||window.webkitAudioContext;if(!ctx)ctx=new C();if(ctx.state==='suspended')ctx.resume();
       var t=ctx.currentTime+0.05;tone(261.63,t,0.9);tone(392,t+0.9,0.9);tone(261.63,t+1.9,1.2);tone(392,t+1.9,1.2)}catch(e){}
   });
+  var menu=document.querySelector('.menu');
+  if(menu){menu.addEventListener('click',function(e){if(e.target.closest('nav a'))menu.removeAttribute('open')});
+    document.addEventListener('keydown',function(e){if(e.key==='Escape'&&menu.open){menu.removeAttribute('open');menu.querySelector('summary').focus()}})}
 })();
 </script>
 </body>
