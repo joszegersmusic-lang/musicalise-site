@@ -139,19 +139,6 @@ a.item:hover h3{text-decoration:underline}
 .steps h3{font-size:23px}
 .steps .who{font-size:15px;font-weight:600;color:var(--amber)}
 
-/* voorbeeldles */
-.les{flex:1 1 520px;background:var(--white);border:1px solid #e3dfd6;border-radius:24px;padding:clamp(20px,3vw,32px);display:flex;flex-direction:column;gap:20px}
-.uitleg{border-left:3px solid var(--green);padding-left:18px;display:flex;flex-direction:column;gap:12px}
-.play{align-self:flex-start;font:inherit;font-weight:600;font-size:15px;background:var(--green);color:#fff;border:0;border-radius:999px;padding:12px 20px;cursor:pointer}
-.play:hover{background:var(--green-d)}
-.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
-.opt{font:inherit;font-size:17px;font-weight:500;text-align:left;padding:14px 16px;border-radius:12px;cursor:pointer;background:#fff;border:1px solid #cfc9bc;color:var(--ink)}
-.opt:hover{border-color:var(--ink)}
-.opt.ok{background:var(--green-l);border-color:var(--green);color:var(--green-d)}
-.opt.no{background:var(--red-l);border-color:#a3402c;color:var(--red)}
-.fb{border-radius:12px;padding:14px 16px;font-size:16px}
-.fb.ok{background:var(--green-l);color:var(--green-d)}.fb.no{background:var(--red-l);color:var(--red)}
-
 /* junior */
 .jr-h{display:flex;align-items:center;gap:16px}
 .jr-h svg{width:72px;height:auto;flex:none;overflow:visible}

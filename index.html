@@ -134,27 +134,6 @@
 <p class="txt" style="max-width:760px">In elk niveau wisselen theorie, gehoor, ritme en muziekgeschiedenis elkaar af. Na vier of vijf stappen volgt een tussentoets, en met een proefexamen test je of je het niveau beheerst.</p>
 </div></section>
 
-<section class="sec paper"><div class="wrap row" style="align-items:flex-start">
-<div class="stack" style="flex:1 1 320px">
-<h2 class="h2">Probeer een les</h2>
-<p class="txt">Zo begint een les over intervallen in de app: een korte uitleg die je kunt laten klinken, daarna een vraag.</p>
-</div>
-<div class="les">
-<div class="uitleg">
-<p>Een <b>interval</b> is de afstand tussen twee tonen. Tel de lettertrappen, de eerste toon telt mee: c–d–e is drie trappen, dus een <b>terts</b>. Van c tot f is een <b>kwart</b>, van c tot g een <b>kwint</b>.</p>
-<button class="play" type="button" id="playCG">Speel c en g</button>
-</div>
-<h3 style="font-size:22px" id="vraag">Welk interval is c–g?</h3>
-<div class="opts" role="group" aria-labelledby="vraag">
-<button class="opt" type="button" data-i="0">Terts</button>
-<button class="opt" type="button" data-i="1">Kwart</button>
-<button class="opt" type="button" data-i="2">Kwint</button>
-<button class="opt" type="button" data-i="3">Sext</button>
-</div>
-<p class="fb" id="fb" role="status" hidden></p>
-</div>
-</div></section>
-
 <section id="voorwie" class="sec dark stage"><div class="wrap stack" style="gap:28px">
 <h2 class="h2">Voor wie</h2>
 <div class="list">
@@ -192,7 +171,7 @@
 <h2 class="h2">Waarom ik Musicalise maakte</h2>
 <p>Ik sta elke week voor orkesten en studenten. Wat me daar steeds opvalt: wie snapt hoe muziek in elkaar zit, speelt vrijer. Je leest sneller, je hoort waar je noot naartoe wil en je durft meer.</p>
 <p>In een repetitie is daar te weinig tijd voor, en een theorieboek gaat thuis zelden open. Daarom heb ik een coach gemaakt die in je broekzak past: tien minuten per dag, op je eigen niveau, met je oren erbij.</p>
-<p class="sig"><b>Jos Zegers</b><span>dirigent en hoofdvakdocent Conservatorium Maastricht</span></p>
+<p class="sig"><b>Jos Zegers</b><span>dirigent en hoofdvakdocent directie Conservatorium Maastricht</span></p>
 </div>
 </div></section>
 
@@ -225,20 +204,6 @@
 
 <script>
 (function(){
-  var opts=document.querySelectorAll('.opt'),fb=document.getElementById('fb');
-  opts.forEach(function(b){b.addEventListener('click',function(){
-    var i=+b.getAttribute('data-i');
-    opts.forEach(function(o){o.classList.remove('ok','no')});
-    opts[2].classList.add('ok'); if(i!==2)b.classList.add('no');
-    fb.hidden=false; fb.className='fb '+(i===2?'ok':'no');
-    fb.innerHTML='<b>'+(i===2?'Goed.':'Net niet.')+'</b> c, d, e, f, g: vijf lettertrappen, dus een kwint. In de app volgen nu nog elf vragen en een luisteroefening.';
-  })});
-  var ctx=null;
-  function tone(f,t0,d){var o=ctx.createOscillator(),g=ctx.createGain();o.type='triangle';o.frequency.value=f;g.gain.setValueAtTime(0.0001,t0);g.gain.exponentialRampToValueAtTime(0.25,t0+0.02);g.gain.exponentialRampToValueAtTime(0.0001,t0+d);o.connect(g);g.connect(ctx.destination);o.start(t0);o.stop(t0+d+0.05)}
-  document.getElementById('playCG').addEventListener('click',function(){
-    try{var C=window.AudioContext||window.webkitAudioContext;if(!ctx)ctx=new C();if(ctx.state==='suspended')ctx.resume();
-      var t=ctx.currentTime+0.05;tone(261.63,t,0.9);tone(392,t+0.9,0.9);tone(261.63,t+1.9,1.2);tone(392,t+1.9,1.2)}catch(e){}
-  });
   // Nieuwsbrief: het adres gaat pas naar Brevo als iemand op de knop drukt. Zonder JavaScript verstuurt de browser het formulier gewoon zelf.
   document.querySelectorAll('form[data-nb]').forEach(function(f){
     var btn=f.querySelector('button'),row=f.querySelector('.nb-row'),msg=f.querySelector('.nb-msg');
