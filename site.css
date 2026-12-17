@@ -98,7 +98,7 @@ img{max-width:100%;height:auto;display:block}
 .nb .nb-note{font-size:14px;line-height:1.5;color:var(--on2)}
 .nb .nb-msg{border-radius:16px;padding:13px 18px;font-size:16px;line-height:1.5;color:#fff;background:rgba(159,214,193,.14);border:1px solid rgba(159,214,193,.45)}
 .nb .nb-msg.no{background:rgba(242,178,92,.14);border-color:rgba(242,178,92,.55)}
-.ctas .nb+.meta{flex-basis:100%}
+
 @media (max-width:720px){.nb-row{flex-direction:column}.nb .btn{width:100%;text-align:center}.nb-in{flex-basis:auto}}
 
 /* wat theorie je oplevert */
