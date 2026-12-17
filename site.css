@@ -85,6 +85,22 @@ img{max-width:100%;height:auto;display:block}
 .hero .meta{max-width:none;font-size:14px}
 }
 
+/* nieuwsbrief (formulier naar Brevo, zonder script van Brevo) */
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap}
+.nb{display:flex;flex-direction:column;gap:10px;width:100%;max-width:560px}
+.nb-row{display:flex;flex-wrap:wrap;gap:10px}
+.nb-row[hidden]{display:none}
+.nb-in{flex:1 1 240px;min-width:0;font:inherit;font-size:17px;line-height:1.2;padding:15px 22px;border-radius:999px;border:2px solid rgba(255,255,255,.4);background:rgba(255,255,255,.08);color:#fff}
+.nb-in::placeholder{color:var(--on2);opacity:1}
+.nb-in:focus{border-color:var(--amber)}
+.nb .btn{font-family:inherit;cursor:pointer}
+.nb .btn[disabled]{opacity:.65;cursor:default}
+.nb .nb-note{font-size:14px;line-height:1.5;color:var(--on2)}
+.nb .nb-msg{border-radius:16px;padding:13px 18px;font-size:16px;line-height:1.5;color:#fff;background:rgba(159,214,193,.14);border:1px solid rgba(159,214,193,.45)}
+.nb .nb-msg.no{background:rgba(242,178,92,.14);border-color:rgba(242,178,92,.55)}
+.ctas .nb+.meta{flex-basis:100%}
+@media (max-width:720px){.nb-row{flex-direction:column}.nb .btn{width:100%;text-align:center}.nb-in{flex-basis:auto}}
+
 /* wat theorie je oplevert */
 .why .photo{flex:0 1 360px;border-radius:24px;overflow:hidden;align-self:stretch;max-height:600px;min-height:320px;position:relative}
 .why .photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 45%}

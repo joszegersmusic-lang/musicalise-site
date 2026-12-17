@@ -51,7 +51,14 @@
 <p class="sub">Klassiek, Jazz en Pop</p>
 <p class="pitch">Muziektheorie, gehoor, ritme en muziekgeschiedenis, met stemapparaat, metronoom en intonatietrainer. Alles in één app, van je eerste muziekles tot het conservatorium.</p>
 <div class="ctas" id="download">
-<a class="btn" href="mailto:info@musicalise.nl?subject=Houd%20me%20op%20de%20hoogte%20van%20Musicalise">Houd me op de hoogte</a>
+<form class="nb" data-nb action="https://849f9740.sibforms.com/serve/MUIFACr3frDlCIpygEznQa7b-jH1vfchFRBXqAZf4jo2IZ38HhFJVW3lAWAkS42KhUYMtVe4Ab9tA9vCxhxslwRHX1yvoL6qC2od5YnB4yfLpFgqGKENCCJVWYnvVA-8_RxpmXBJDC2bFeorLmkzKQ6pbi9_EGu2vcRSNTVDJxQb6FZ3SjqgRU9PgJwRCSLKpQ_i_dzW4dQ3e3dhtA==" method="post">
+<label class="vh" for="nb-top">Je e-mailadres</label>
+<div class="nb-row"><input class="nb-in" id="nb-top" type="email" name="EMAIL" autocomplete="email" placeholder="Je e-mailadres" required><button class="btn" type="submit">Houd me op de hoogte</button></div>
+<div hidden><input type="text" name="email_address_check" value="" tabindex="-1" autocomplete="off"></div>
+<input type="hidden" name="locale" value="en"><input type="hidden" name="html_type" value="simple">
+<p class="nb-msg" role="status" hidden></p>
+<p class="nb-note">Je krijgt af en toe de nieuwsbrief van Musicalise. Afmelden kan altijd. <a href="/privacy.html#nieuwsbrief">Privacy</a></p>
+</form>
 <p class="meta">Vanaf 1 januari 2027 in de App Store en op Google Play. Gratis te downloaden en te proberen.</p>
 </div>
 </div>
@@ -199,8 +206,15 @@
 <div class="end-img"><img src="/img/cello.webp" alt="Snaren en kam van een cello, van dichtbij" width="970" height="882" loading="lazy"></div>
 <div class="wrap">
 <h2 class="h2">Vanaf 1 januari 2027 in de App Store en op Google Play</h2>
-<p>Gratis te downloaden en te proberen.</p>
-<a class="btn" href="mailto:info@musicalise.nl?subject=Houd%20me%20op%20de%20hoogte%20van%20Musicalise">Houd me op de hoogte</a>
+<p>Gratis te downloaden en te proberen. Wil je weten wanneer hij er is? Schrijf je in voor de nieuwsbrief.</p>
+<form class="nb" data-nb action="https://849f9740.sibforms.com/serve/MUIFACr3frDlCIpygEznQa7b-jH1vfchFRBXqAZf4jo2IZ38HhFJVW3lAWAkS42KhUYMtVe4Ab9tA9vCxhxslwRHX1yvoL6qC2od5YnB4yfLpFgqGKENCCJVWYnvVA-8_RxpmXBJDC2bFeorLmkzKQ6pbi9_EGu2vcRSNTVDJxQb6FZ3SjqgRU9PgJwRCSLKpQ_i_dzW4dQ3e3dhtA==" method="post">
+<label class="vh" for="nb-end">Je e-mailadres</label>
+<div class="nb-row"><input class="nb-in" id="nb-end" type="email" name="EMAIL" autocomplete="email" placeholder="Je e-mailadres" required><button class="btn" type="submit">Houd me op de hoogte</button></div>
+<div hidden><input type="text" name="email_address_check" value="" tabindex="-1" autocomplete="off"></div>
+<input type="hidden" name="locale" value="en"><input type="hidden" name="html_type" value="simple">
+<p class="nb-msg" role="status" hidden></p>
+<p class="nb-note">Je krijgt af en toe de nieuwsbrief van Musicalise. Afmelden kan altijd. <a href="/privacy.html#nieuwsbrief">Privacy</a></p>
+</form>
 </div>
 </section>
 
@@ -231,12 +245,35 @@
     try{var C=window.AudioContext||window.webkitAudioContext;if(!ctx)ctx=new C();if(ctx.state==='suspended')ctx.resume();
       var t=ctx.currentTime+0.05;tone(261.63,t,0.9);tone(392,t+0.9,0.9);tone(261.63,t+1.9,1.2);tone(392,t+1.9,1.2)}catch(e){}
   });
+  // Nieuwsbrief: het adres gaat pas naar Brevo als iemand op de knop drukt. Zonder JavaScript verstuurt de browser het formulier gewoon zelf.
+  document.querySelectorAll('form[data-nb]').forEach(function(f){
+    var btn=f.querySelector('button'),row=f.querySelector('.nb-row'),msg=f.querySelector('.nb-msg');
+    function say(t,ok){msg.textContent=t;msg.className='nb-msg'+(ok?'':' no');msg.hidden=false}
+    f.addEventListener('submit',function(e){
+      if(!window.fetch||!window.FormData)return;
+      e.preventDefault();
+      btn.disabled=true;
+      fetch(f.action,{method:'POST',body:new FormData(f),credentials:'omit'})
+        .then(function(r){return r.json()})
+        .then(function(d){
+          if(d&&d.success){
+            row.hidden=true;
+            say('Bijna klaar! Check je mail en klik op de link om je inschrijving te bevestigen.',true);
+            if(window.goatcounter&&goatcounter.count)goatcounter.count({path:'nieuwsbrief-aanmelding',title:'Aanmelding nieuwsbrief',event:true});
+          }else{
+            var t=d&&d.errors?(d.errors.EMAIL||d.errors[Object.keys(d.errors)[0]]):'';
+            say(t||'Je inschrijving is niet opgeslagen. Probeer het nog een keer.',false);btn.disabled=false;
+          }
+        })
+        .catch(function(){say('Dat lukte niet. Probeer het later nog eens, of mail naar info@musicalise.nl.',false);btn.disabled=false});
+    });
+  });
   var menu=document.querySelector('.menu');
   if(menu){menu.addEventListener('click',function(e){if(e.target.closest('nav a'))menu.removeAttribute('open')});
     document.addEventListener('keydown',function(e){if(e.key==='Escape'&&menu.open){menu.removeAttribute('open');menu.querySelector('summary').focus()}})}
 })();
 </script>
-<!-- Anonieme bezoekerstelling (GoatCounter, zonder cookies). Alleen op de startpagina en de adressen onder /go/; niet op privacy, support, voorwaarden en opdracht, want daar linkt de app naar. -->
+<!-- Anonieme bezoekerstelling (GoatCounter, zonder cookies). Alleen op de startpagina, de adressen onder /go/ en /nieuwsbrief/bevestigd/; niet op privacy, support, voorwaarden en opdracht, want daar linkt de app naar. Een verstuurde inschrijving telt als "nieuwsbrief-aanmelding". -->
 <script data-goatcounter="https://musicalise.goatcounter.com/count" async src="/count.js"></script>
 </body>
 </html>
