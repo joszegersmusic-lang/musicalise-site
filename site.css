@@ -122,7 +122,7 @@ a.item:hover h3{text-decoration:underline}
 .slim .body{flex:1 1 520px;gap:22px}
 .study{border-top:1px solid var(--line);padding-top:22px;display:flex;flex-direction:column;gap:8px}
 .study h3{font-size:23px}
-.study .src,.slim .note{font-size:14px;color:var(--muted)}
+.study .src{font-size:14px;color:var(--muted)}
 .slim .close{border-top:1px solid var(--line);padding-top:22px;font-size:clamp(18px,1.5vw,19px);line-height:1.55;color:var(--ink)}
 @media (max-width:720px){.slim .photo{flex:1 1 100%;min-height:0;height:240px}.slim .photo img{object-position:50% 42%}}
 
