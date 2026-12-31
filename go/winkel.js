@@ -2,6 +2,7 @@
    Dit is de enige plek waar staat waar die adressen heen leiden.
 
    LIVE = false  alles gaat naar de startpagina (stand tot de lancering).
+   Sinds 31 december 2026 staat LIVE aan: de app staat in beide winkels.
    LIVE = true   iPhone en iPad naar de App Store, Android naar Google Play,
                  een computer naar de startpagina met de twee winkelknoppen.
 
@@ -9,12 +10,11 @@
    per kanaal tonen hoeveel installaties het opleverde. Er worden geen personen
    gevolgd en er komen geen cookies bij.
 
-   Bij de lancering: IOS_ID invullen en LIVE op true zetten.
    Zodra App Store Connect een campagnelink geeft: IOS_PT invullen (het getal achter pt=). */
 (function () {
   'use strict';
-  var LIVE = false;
-  var IOS_ID = '';                  /* Apple-ID van de app, alleen cijfers */
+  var LIVE = true;
+  var IOS_ID = '6838128205';        /* Apple-ID van de app, alleen cijfers */
   var IOS_PT = '';                  /* providertoken van de campagnelinks */
   var AND_ID = 'nl.musicalise.app'; /* pakketnaam in Google Play */
   var THUIS = '/';

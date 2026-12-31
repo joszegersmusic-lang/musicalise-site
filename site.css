@@ -162,7 +162,9 @@ a.item:hover h3{text-decoration:underline}
 .end .wrap{position:relative;display:flex;flex-direction:column;gap:18px;align-items:flex-start}
 .end h2{color:#fff;max-width:680px}
 .end p{font-size:19px;color:var(--on)}
-@media (max-width:720px){.end-img{width:100%}.end-img::after{background:rgba(9,26,21,.8)}.end .btn{align-self:stretch;text-align:center}}
+.end .ctas{margin-top:4px}
+.end .nb-lead{margin-top:22px;padding-top:26px;border-top:1px solid var(--on-line);width:100%;max-width:560px}
+@media (max-width:720px){.end-img{width:100%}.end-img::after{background:rgba(9,26,21,.8)}.end .btn{align-self:stretch;text-align:center}.end .ctas{align-self:stretch}}
 
 /* voet */
 .foot{background:var(--night);color:var(--on2);font-size:15px;border-top:1px solid rgba(255,255,255,.1)}
